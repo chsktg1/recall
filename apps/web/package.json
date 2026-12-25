@@ -1,0 +1,12 @@
+{
+  "name": "@recall/web",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "dependencies": {
+    "@recall/core": "*",
+    "react": "^19",
+    "react-dom": "^19",
+    "lucide-react": "^0.511.0"
+  }
+}

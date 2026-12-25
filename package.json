@@ -1,0 +1,30 @@
+{
+  "name": "recall",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "build": "tsc --noEmit && vite build apps/web",
+    "start": "node --import tsx apps/api/main.ts",
+    "demo": "npm start -- --demo",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "bench": "node --import tsx tests/bench.ts"
+  },
+  "devDependencies": {
+    "node": "22.16.0",
+    "@types/node": "22.15.30",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "~5.8.3",
+    "tsx": "^4.19.4",
+    "vite": "^6.4.1",
+    "prettier": "^3.5.3"
+  },
+  "overrides": {
+    "sharp": "0.33.5"
+  }
+}

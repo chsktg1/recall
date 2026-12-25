@@ -1,0 +1,12 @@
+{
+  "name": "@recall/core",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "exports": "./index.ts",
+  "dependencies": {
+    "@xenova/transformers": "2.17.2",
+    "he": "^1.2.0",
+    "@types/he": "^1.2.3"
+  }
+}
